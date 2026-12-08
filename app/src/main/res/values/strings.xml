@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Auto Cache Cleaner</string>
+    <string name="svc_desc">Opens each selected app\'s settings page and taps "Clear cache" for you at the scheduled time. It does not read or collect any data.</string>
+</resources>
